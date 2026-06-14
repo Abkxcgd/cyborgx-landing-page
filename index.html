@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CYBORG X</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+content:'';
+position:fixed;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#00ffff22 1px,transparent 1px);
+background-size:40px 40px;
+animation:gridMove 15s linear infinite;
+z-index:-1;
+}
+
+@keyframes gridMove{
+0%{transform:translate(0,0);}
+100%{transform:translate(-100px,-100px);}
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:fixed;
+width:100%;
+background:rgba(0,0,0,.3);
+backdrop-filter:blur(10px);
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00ffff;
+text-shadow:0 0 20px #00ffff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00ffff;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:5rem;
+color:#00ffff;
+text-shadow:
+0 0 10px #00ffff,
+0 0 30px #00ffff,
+0 0 60px #00ffff;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #00ffff;
+}
+to{
+text-shadow:0 0 50px #00ffff;
+}
+}
+
+.hero p{
+max-width:700px;
+margin-top:20px;
+font-size:1.2rem;
+line-height:1.8;
+color:#ddd;
+}
+
+.btn{
+margin-top:35px;
+padding:15px 40px;
+font-size:18px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+background:#00ffff;
+color:#000;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px #00ffff;
+}
+
+/* Features */
+
+.features{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:3rem;
+margin-bottom:50px;
+color:#00ffff;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+padding:30px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px #00ffff;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00ffff;
+}
+
+/* Stats */
+
+.stats{
+padding:100px 10%;
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:3rem;
+color:#00ffff;
+}
+
+/* Footer */
+
+footer{
+padding:40px;
+text-align:center;
+background:#02040c;
+border-top:1px solid #00ffff44;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">CYBORG X</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Features</a></li>
+<li><a href="#">Technology</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>WELCOME TO THE FUTURE</h1>
+
+<p>
+Cyborg X is a next-generation AI ecosystem that combines
+Artificial Intelligence, Cyber Security, Automation and
+Advanced Robotics into one futuristic platform.
+</p>
+
+<button class="btn">ENTER THE FUTURE</button>
+
+</section>
+
+<section class="features">
+
+<h2 class="section-title">CORE TECHNOLOGIES</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤖 Artificial Intelligence</h3>
+<p>Smart systems that learn, adapt and evolve.</p>
+</div>
+
+<div class="card">
+<h3>🔐 Cyber Security</h3>
+<p>Advanced protection against modern threats.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Quantum Speed</h3>
+<p>Lightning-fast processing architecture.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Global Network</h3>
+<p>Connected intelligence across the planet.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>10M+</h2>
+<p>Users Connected</p>
+</div>
+
+<div class="stat">
+<h2>99.9%</h2>
+<p>Security Accuracy</p>
+</div>
+
+<div class="stat">
+<h2>150+</h2>
+<p>Countries Reached</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 CYBORG X | Powered By Artificial Intelligence
+</footer>
+
+</body>
+</html>
